@@ -1,0 +1,19 @@
+{
+  "name": "nobogus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Test LLM output the way unit tests test code.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node evals/marketing-copy.ts",
+    "eval": "EVAL_JUDGE=1 node evals/marketing-copy.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
